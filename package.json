@@ -1,6 +1,6 @@
 {
   "name": "@file-viewer/core",
-  "version": "3.4.2",
+  "version": "3.4.4",
   "private": false,
   "type": "module",
   "description": "Framework-neutral TypeScript APIs for browser-side file preview, renderer presets, search, zoom, page navigation, print and export.",
@@ -55,6 +55,11 @@
       "types": "./dist/assets.d.ts",
       "import": "./dist/assets.js",
       "default": "./dist/assets.js"
+    },
+    "./text-encoding": {
+      "types": "./dist/text-encoding.d.ts",
+      "import": "./dist/text-encoding.js",
+      "default": "./dist/text-encoding.js"
     },
     "./headless": {
       "file-viewer-custom-locales": {
@@ -138,6 +143,8 @@
     "headless.d.ts",
     "print-mask.js",
     "print-mask.d.ts",
+    "text-encoding.js",
+    "text-encoding.d.ts",
     "vendor",
     "README.md",
     "README.en.md",
@@ -149,7 +156,7 @@
     "type-check": "node ../build-support/check-bundled-types.mjs"
   },
   "dependencies": {
-    "dompurify": "3.5.1"
+    "dompurify": "3.5.2"
   },
   "devDependencies": {
     "typescript": "^6.0.3"
